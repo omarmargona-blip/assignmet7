@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <!-- Top Navigation -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top bg-white shadow-sm p-3">
+            <div class="container max-w-1250">
+                <div class="d-flex align-items-center">
+                    <span
+                        class="me-3 bg-color-1 p-2 p-lg-3 rounded-circle bg-gradient shadow-sm d-inline-flex align-items-center justify-content-center">
+                        <i class="fa-solid fa-utensils text-white fs-5"></i>
+                    </span>
+                    <div>
+                        <a class="navbar-brand fw-bold fs-4 p-0 m-0 d-block" href="#">What's For Dinner</a>
+                        <p class="m-0 small text-muted">Your daily meal inspiration</p>
+                    </div>
+                </div>
+
+                <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#topNavMenu" aria-controls="topNavMenu" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="topNavMenu">
+                    <ul class="navbar-nav ms-auto my-2 my-lg-0 d-flex gap-3 align-items-center fs-5">
+                        <li class="nav-item nav-item-hover cursor" title="Saved Meals">
+                            <i class="fa-solid fa-bookmark"></i>
+                        </li>
+                        <li class="nav-item nav-item-hover cursor" title="Recent History">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </li>
+                        <li class="nav-item nav-item-hover cursor" title="Preferences">
+                            <i class="fa-solid fa-gear"></i>
+                        </li>
+                        <li class="nav-item nav-item-hover cursor">
+                            <img src="images/avatar-2.jpg" alt="Profile avatar" width="40"
+                                class="rounded-circle img-border" />
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Dish Showcase -->
+    <main class="meal-stage min-vh-100 py-5">
+        <section class="container pt-5 max-w-1250">
+            <div class="pt-3" id="dish-showcase"></div>
+        </section>
+    </main>
+
+    <!-- Script -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+/*  global style */
+
+:root {
+    --main-color: #FF5311;
+    --hover-color: #F54900;
+    --secondary-color: #4A5565;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFFBEA;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.color-1 {
+    color: var(--main-color);
+}
+
+.color-2 {
+    color: #E17100;
+}
+
+.bg-color-1 {
+    background-color: var(--main-color);
+}
+
+.bg-color-2 {
+    background-color: #FFEDD4;
+}
+
+.bg-color-3 {
+    background-color: #FEF2F2;
+}
+
+.bg-color-4 {
+    background-color: #FFF9EB;
+}
+
+.bg-color-5 {
+    background-color: #FF6900;
+}
+
+.bg-color-6 {
+    background-color: #FFFBEB;
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+.max-w-1250 {
+    max-width: 78.3rem;
+}
+
+/* ==================================== */
+/*  1- navbar */
+.nav-item-hover {
+    color: var(--secondary-color);
+    transition: color 200ms;
+}
+
+.nav-item-hover:hover {
+    color: var(--hover-color);
+}
+
+.img-border {
+    border: 2px solid #FFB86A;
+}
+
+/* ==================================== */
+/*  2- hero */
+
+.recipe-img-col {
+    min-height: 550px;
+}
+
+.recipe-img {
+    height: 100%;
+    min-height: 550px;
+}
+
+@media (min-width: 992px) {
+    .recipe-card {
+        height: 700px;
+    }
+
+    .recipe-card .row,
+    .recipe-img-col,
+    .content-scroll {
+        height: 100%;
+    }
+
+    .content-scroll {
+        overflow-y: auto;
+    }
+}
+
+.btn-hover {
+    transition: background-color 200ms;
+}
+
+.btn-hover:hover {
+    background-color: #FFD6A7;
+}
+
+.nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+    color: var(--main-color);
+    border-bottom: 2px solid var(--main-color);
+}
+
+.nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active:hover {
+    color: var(--main-color);
+}
+
+.nav-tabs .nav-link {
+    border: none;
+    color: rgba(0, 0, 0, 0.7);
+    transition: color 750ms;
+}
+
+.nav-tabs {
+    border-bottom: none;
+}
+
+.nav-tabs .nav-link:hover {
+    color: black;
+}
+
+.content-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #ffcfc2 transparent;
+}
+
+.num {
+    width: 30px;
+    height: 30px;
+}
+
+.step-num {
+    width: 45px;
+    height: 45px;
+}
+
+.steps-list {
+    max-height: 430px;
+}
+
+.nutri-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.nutri-pink {
+    background-color: #FCE7F3;
+    color: #E60076;
+}
+
+.btn-gradient {
+    background: linear-gradient(90deg, #FF6A00, #FF3D2E);
+    border: 0;
+    transition: transform 200ms;
+}
+
+.btn-gradient:hover {
+    transform: scale(1.05);
+}
+
+/* ========================== */
